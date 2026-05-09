@@ -1,66 +1,85 @@
 body {
-  font-family: Arial;
+  font-family: Verdana;
   margin: 0;
-  background-color: #5c7cb8;
+  padding: 0;
+  background: linear-gradient(27deg, rgb(50, 67, 118) 15%, rgb(178, 206, 230) 100%);
+  height: 100%;
+  box-sizing: border-box;
 }
 
 .header {
   display: flex;
   justify-content: center;
   align-items: center;
-  background-color: #192185;
-  color: #FCEADE;
-  padding: 20px;
+  background-color: #324376;
+  color: #F5DD90;
+  padding: 15px;
 }
 
-.footer {
+.hero {
   display: flex;
   justify-content: center;
   align-items: center;
-  background-color: #192185;
-  color: #FCEADE;
-  padding: 8px;
+  height: 200px;
+  background-color: #F5DD90;
+  color: #F68E5F;
+  font-size: 26px;
 }
 
 .contenedor {
   padding: 20px;
 }
 
-.grid-eventos {
+.grid-planes {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat 3, 1fr;
   gap: 20px;
 }
-@media (max-width: 1024px) {
-  .grid-eventos {
-    grid-template-columns: repeat(2, 1fr);
+@media (max-width: 768px) {
+  .grid-planes {
+    grid-template-columns: 1fr;
   }
 }
-@media (max-width: 600px) {
-  .grid-eventos {
+
+.grid-entrenadores {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+@media (max-width: 768px) {
+  .grid-entrenadores {
     grid-template-columns: 1fr;
   }
 }
 
 .card {
-  background-color: #C7EDE4;
-  padding: 15px;
-  border-radius: 10px;
+  background-color: #FFF;
+  padding: 20px;
+  border-radius: 15px;
   text-align: center;
 }
 .card h3 {
-  color: #5c7cb8;
+  color: #324376;
 }
 .card button {
-  background-color: #5c7cb8;
-  color: #FCEADE;
+  background-color: #586BA4;
+  color: #F5DD90;
   border: none;
   padding: 10px;
   cursor: pointer;
   border-radius: 5px;
 }
 .card button:hover {
-  background-color: #FCEADE;
+  background-color: #F5DD90;
+}
+
+.footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #324376;
+  color: #F5DD90;
+  padding: 8px;
 }
 
 /*# sourceMappingURL=styles.css.map */
