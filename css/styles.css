@@ -1,8 +1,8 @@
 body {
-  font-family: Verdana;
+  font-family: Georgia, serif;
   margin: 0;
   padding: 0;
-  background: linear-gradient(27deg, rgb(50, 67, 118) 15%, rgb(178, 206, 230) 100%);
+  background: linear-gradient(180deg, rgb(245, 230, 211) 15%, rgb(232, 208, 179) 100%);
   height: 100%;
   box-sizing: border-box;
 }
@@ -11,8 +11,8 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
-  background-color: #324376;
-  color: #F5DD90;
+  background-color: #3E2723;
+  color: #C8A27C;
   padding: 15px;
 }
 
@@ -21,8 +21,8 @@ body {
   justify-content: center;
   align-items: center;
   height: 200px;
-  background-color: #F5DD90;
-  color: #F68E5F;
+  background-color: #6F4E37;
+  color: #C8A27C;
   font-size: 26px;
 }
 
@@ -30,55 +30,71 @@ body {
   padding: 20px;
 }
 
-.grid-planes {
+.grid-menu {
   display: grid;
-  grid-template-columns: repeat 3, 1fr;
+  grid-template-columns: repeat(3, minmax(250px, 1fr));
   gap: 20px;
 }
+@media (max-width: 1024px) {
+  .grid-menu {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
 @media (max-width: 768px) {
-  .grid-planes {
+  .grid-menu {
     grid-template-columns: 1fr;
   }
 }
+@media (max-width: 480px) {
+  .grid-menu {
+    gap: 15px;
+  }
+}
 
-.grid-entrenadores {
+.grid-opciones {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(2, minmax(250px, 1fr));
   gap: 20px;
 }
 @media (max-width: 768px) {
-  .grid-entrenadores {
+  .grid-opciones {
     grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 480px) {
+  .grid-opciones {
+    gap: 15px;
   }
 }
 
 .card {
-  background-color: #FFF;
+  background-color: #FFF8F0;
   padding: 20px;
   border-radius: 15px;
   text-align: center;
 }
 .card h3 {
-  color: #324376;
+  color: #3E2723;
 }
 .card button {
-  background-color: #586BA4;
-  color: #F5DD90;
+  background-color: #8B5E3C;
+  color: #FFF8F0;
   border: none;
+  width: 150px;
   padding: 10px;
   cursor: pointer;
   border-radius: 5px;
 }
 .card button:hover {
-  background-color: #F5DD90;
+  background-color: #6F4E37;
 }
 
 .footer {
   display: flex;
   justify-content: center;
   align-items: center;
-  background-color: #324376;
-  color: #F5DD90;
+  background-color: #3E2723;
+  color: #C8A27C;
   padding: 8px;
 }
 

@@ -6,8 +6,9 @@
 
 @mixin boton{
     background-color: $color-terciario;
-    color: $color-primario;
+    color: $color-blanco;
     border: none;
+    width: 150px;
     padding: 10px;
     cursor: pointer;
     border-radius: 5px;
